@@ -1,0 +1,1606 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>合家欢闭门一家欢冷淑珍_合家欢家庭影像官方平台_闭门一家欢精品内容社区</title>
+<meta name="description" content="合家欢闭门一家欢冷淑珍官方网站，专注家庭影像与亲情记录，为创作者与企业搭建高品质内容生态，提供高清原创视频、创作者社区与持续运营的品牌内容平台。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c2410c'/%3E%3Cpath d='M18 42c0-9 6-15 14-15s14 6 14 15' fill='none' stroke='%23fff7ed' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='24' cy='24' r='4' fill='%23fdba74'/%3E%3Ccircle cx='40' cy='24' r='4' fill='%23fdba74'/%3E%3C/svg%3E">
+<style>
+:root{
+  --amber:#c2410c;
+  --amber-deep:#7c2d12;
+  --amber-soft:#fdba74;
+  --cream:#fff7ed;
+  --cream-2:#ffedd5;
+  --ink:#3f2a1d;
+  --ink-soft:#6b4f3d;
+  --line:#f0d9c0;
+  --card:#fffdfa;
+  --shadow:0 10px 30px rgba(124,45,18,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:118px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--cream);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:800}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+
+/* ===== 吸顶区 ===== */
+.sticky-wrap{position:sticky;top:0;z-index:50}
+.announce{
+  background:linear-gradient(90deg,var(--amber-deep),var(--amber));
+  color:#fff7ed;
+  font-size:13.5px;
+  display:flex;align-items:center;gap:10px;
+  padding:9px 18px;
+  overflow:hidden;
+}
+.announce .dot{
+  width:8px;height:8px;border-radius:50%;background:#fde68a;flex:none;
+  box-shadow:0 0 0 0 rgba(253,230,138,.7);
+  animation:pulse 1.8s infinite;
+}
+@keyframes pulse{
+  0%{box-shadow:0 0 0 0 rgba(253,230,138,.7)}
+  70%{box-shadow:0 0 0 8px rgba(253,230,138,0)}
+  100%{box-shadow:0 0 0 0 rgba(253,230,138,0)}
+}
+.announce .txt{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.announce .txt b{color:#fde68a;font-weight:700}
+.announce .more{
+  flex:none;font-size:12.5px;border:1px solid rgba(255,237,213,.55);
+  padding:2px 10px;border-radius:999px;color:#fff7ed;background:transparent;
+  transition:.2s;
+}
+.announce .more:hover{background:rgba(255,237,213,.18)}
+
+header.site{
+  background:rgba(255,253,250,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+  box-shadow:0 2px 10px rgba(124,45,18,.04);
+}
+.nav-inner{
+  max-width:1200px;margin:0 auto;padding:12px 20px;
+  display:flex;align-items:center;gap:18px;
+}
+.logo{display:flex;align-items:center;gap:10px;flex:none}
+.logo .mark{
+  width:40px;height:40px;border-radius:12px;
+  background:linear-gradient(135deg,var(--amber),#ea580c 60%,#f59e0b);
+  display:grid;place-items:center;
+  box-shadow:0 6px 14px rgba(194,65,12,.3);
+}
+.logo .mark svg{width:24px;height:24px}
+.logo .name{font-size:18px;font-weight:900;letter-spacing:.5px;line-height:1.15}
+.logo .name small{display:block;font-size:10.5px;font-weight:500;color:var(--ink-soft);letter-spacing:2px}
+nav.main{display:flex;gap:4px;margin-left:8px;flex:1}
+nav.main a{
+  padding:7px 12px;border-radius:9px;font-size:14.5px;color:var(--ink-soft);
+  font-weight:600;transition:.18s;white-space:nowrap;
+}
+nav.main a:hover{background:var(--cream-2);color:var(--amber-deep)}
+.search-box{
+  display:flex;align-items:center;gap:6px;flex:none;
+  background:var(--cream-2);border:1px solid var(--line);
+  border-radius:10px;padding:5px 8px 5px 12px;
+}
+.search-box input{
+  border:0;background:transparent;outline:none;font-size:13.5px;width:150px;color:var(--ink);
+}
+.search-box input::placeholder{color:#a98a70}
+.search-box button{
+  border:0;background:var(--amber);color:#fff;border-radius:7px;
+  padding:5px 12px;font-size:13px;font-weight:700;transition:.18s;
+}
+.search-box button:hover{background:var(--amber-deep)}
+.btn-ghost{
+  border:1px solid var(--amber);color:var(--amber);background:transparent;
+  border-radius:9px;padding:7px 14px;font-size:13.5px;font-weight:700;transition:.18s;flex:none;
+}
+.btn-ghost:hover{background:var(--amber);color:#fff}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:9px;
+  width:40px;height:40px;place-items:center;flex:none;
+}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);margin:3px 0;border-radius:2px;transition:.2s}
+.search-feedback{
+  max-width:1200px;margin:0 auto;padding:0 20px;
+}
+.search-feedback .tip{
+  display:none;background:#fff3e0;border:1px solid var(--amber-soft);
+  color:var(--amber-deep);font-size:13px;border-radius:9px;padding:7px 12px;margin-bottom:8px;
+}
+.search-feedback .tip.on{display:block}
+
+/* ===== 通用容器 ===== */
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+section{padding:62px 0}
+.sec-head{
+  display:flex;align-items:flex-end;justify-content:space-between;
+  gap:16px;margin-bottom:30px;flex-wrap:wrap;
+}
+.sec-head .eyebrow{
+  font-size:12.5px;font-weight:800;letter-spacing:2px;color:var(--amber);
+  text-transform:uppercase;display:flex;align-items:center;gap:8px;margin-bottom:8px;
+}
+.sec-head .eyebrow::before{content:"";width:22px;height:2px;background:var(--amber);display:inline-block}
+.sec-head h2{font-size:clamp(23px,3vw,31px);color:var(--ink)}
+.sec-head h2 em{font-style:normal;color:var(--amber)}
+.sec-head p.desc{color:var(--ink-soft);font-size:14.5px;max-width:560px;margin-top:8px}
+.link-more{
+  font-size:13.5px;font-weight:800;color:var(--amber);border-bottom:2px solid var(--amber-soft);
+  padding-bottom:2px;flex:none;
+}
+.link-more:hover{border-color:var(--amber)}
+
+/* ===== 首屏 4:6 ===== */
+.hero{
+  background:
+    radial-gradient(900px 400px at 88% 8%,rgba(253,186,116,.35),transparent 60%),
+    radial-gradient(700px 380px at 4% 92%,rgba(245,158,11,.18),transparent 60%),
+    var(--cream);
+  padding-top:52px;
+}
+.hero-grid{
+  display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);
+  gap:44px;align-items:center;
+}
+.hero-copy .badge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:5px 14px;font-size:12.5px;font-weight:800;color:var(--amber-deep);
+  box-shadow:var(--shadow);margin-bottom:20px;
+}
+.hero-copy .badge i{width:7px;height:7px;border-radius:50%;background:#16a34a;display:inline-block}
+h1{
+  font-size:clamp(30px,4.2vw,46px);
+  letter-spacing:1px;color:var(--ink);line-height:1.22;font-weight:900;
+}
+h1 .hl{
+  color:var(--amber);
+  position:relative;display:inline-block;
+}
+h1 .hl::after{
+  content:"";position:absolute;left:0;right:0;bottom:4px;height:10px;
+  background:rgba(253,186,116,.5);z-index:-1;border-radius:4px;
+}
+.hero-lead{
+  margin-top:16px;font-size:16px;color:var(--ink-soft);font-weight:600;
+}
+.hero-intro{
+  margin-top:14px;font-size:14.5px;color:var(--ink-soft);
+  border-left:3px solid var(--amber-soft);padding-left:14px;line-height:1.85;
+}
+.hero-intro b{color:var(--amber-deep)}
+.hero-actions{display:flex;gap:12px;margin-top:24px;flex-wrap:wrap}
+.btn-primary{
+  background:linear-gradient(135deg,var(--amber),#ea580c);
+  color:#fff;border:0;border-radius:11px;padding:12px 24px;
+  font-size:14.5px;font-weight:800;box-shadow:0 8px 20px rgba(194,65,12,.28);
+  transition:.2s;
+}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(194,65,12,.34)}
+.btn-line{
+  background:#fff;color:var(--amber-deep);border:1.5px solid var(--amber-soft);
+  border-radius:11px;padding:12px 22px;font-size:14.5px;font-weight:800;transition:.2s;
+}
+.btn-line:hover{background:var(--cream-2)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:12px;margin-top:30px;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:14px 12px;text-align:center;box-shadow:var(--shadow);
+}
+.stat .num{font-size:24px;font-weight:900;color:var(--amber);line-height:1.1}
+.stat .num span{font-size:13px;font-weight:800}
+.stat .lb{font-size:12.5px;color:var(--ink-soft);margin-top:4px;font-weight:600}
+
+.hero-visual{position:relative;min-width:0}
+.hero-frame{
+  border-radius:24px;overflow:hidden;box-shadow:0 24px 50px rgba(124,45,18,.2);
+  border:6px solid #fff;background:#fff;
+}
+.hero-frame img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.hero-tag{
+  position:absolute;left:-14px;bottom:26px;
+  background:#fff;border-radius:14px;padding:12px 18px;
+  box-shadow:0 14px 30px rgba(124,45,18,.18);
+  display:flex;align-items:center;gap:11px;max-width:88%;
+}
+.hero-tag .ring{
+  width:38px;height:38px;border-radius:50%;flex:none;
+  background:conic-gradient(var(--amber) 0 72%,var(--cream-2) 72% 100%);
+  display:grid;place-items:center;font-size:11px;font-weight:900;color:var(--amber-deep);
+}
+.hero-tag .ring span{background:#fff;width:28px;height:28px;border-radius:50%;display:grid;place-items:center}
+.hero-tag .tt{font-size:13px;font-weight:800;line-height:1.4}
+.hero-tag .tt small{display:block;color:var(--ink-soft);font-size:11.5px;font-weight:600}
+.play-dot{
+  position:absolute;right:22px;top:22px;width:52px;height:52px;border-radius:50%;
+  background:rgba(255,255,255,.88);display:grid;place-items:center;
+  box-shadow:0 8px 22px rgba(124,45,18,.25);
+}
+.play-dot svg{width:18px;height:18px;margin-left:3px}
+
+/* ===== 通用卡片 ===== */
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);transition:.22s;min-width:0;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 38px rgba(124,45,18,.13)}
+
+/* ===== 品牌简介 & 数据 ===== */
+.brand-about{
+  background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.about-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:start}
+.about-text p{font-size:15px;color:var(--ink-soft);margin-bottom:14px}
+.about-text p b{color:var(--amber-deep)}
+.about-points{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+.point{
+  background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:12px 14px;
+  font-size:13.5px;font-weight:700;color:var(--amber-deep);display:flex;gap:9px;align-items:flex-start;
+}
+.point i{color:var(--amber);font-style:normal;font-weight:900}
+.about-side{display:grid;gap:14px}
+.about-quote{
+  background:linear-gradient(140deg,var(--amber-deep),var(--amber));
+  color:#fff7ed;border-radius:18px;padding:26px;position:relative;overflow:hidden;
+}
+.about-quote::after{
+  content:"“";position:absolute;right:14px;top:-14px;font-size:100px;opacity:.16;font-family:Georgia,serif;
+}
+.about-quote h3{font-size:17px;margin-bottom:10px;color:#fde68a}
+.about-quote p{font-size:14px;line-height:1.85;opacity:.94}
+.about-quote .sig{margin-top:14px;font-size:12.5px;font-weight:800;letter-spacing:1px;color:#fde68a}
+.mini-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.mini-metrics div{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 10px;text-align:center;
+}
+.mini-metrics .n{font-size:19px;font-weight:900;color:var(--amber)}
+.mini-metrics .l{font-size:11.5px;color:var(--ink-soft);font-weight:600;margin-top:2px}
+
+/* ===== 焦点内容（一重点大图 + 文字列表） ===== */
+.focus-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:28px;align-items:start}
+.focus-main{overflow:hidden;display:flex;flex-direction:column}
+.focus-main .cover{position:relative}
+.focus-main .cover img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.focus-main .cover .tagbar{position:absolute;left:14px;bottom:12px;display:flex;gap:8px;flex-wrap:wrap}
+.pill{
+  background:rgba(255,247,237,.94);color:var(--amber-deep);font-size:11.5px;font-weight:800;
+  padding:3px 10px;border-radius:999px;
+}
+.pill.dark{background:rgba(63,42,29,.8);color:#fff7ed}
+.focus-main .body{padding:20px 22px 22px}
+.focus-main h3{font-size:20px;margin-bottom:9px}
+.focus-main .body p{font-size:14px;color:var(--ink-soft)}
+.focus-main .meta{
+  display:flex;align-items:center;gap:14px;margin-top:16px;font-size:12.5px;
+  color:var(--ink-soft);flex-wrap:wrap;
+}
+.focus-list{display:grid;gap:12px}
+.fl-item{
+  display:flex;gap:14px;padding:15px 16px;align-items:flex-start;
+  background:#fff;border:1px solid var(--line);border-radius:14px;transition:.2s;
+}
+.fl-item:hover{border-color:var(--amber-soft);background:#fffdf7;transform:translateX(3px)}
+.fl-item .idx{
+  flex:none;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:var(--cream-2);color:var(--amber-deep);font-weight:900;font-size:14px;
+}
+.fl-item h4{font-size:15px;margin-bottom:4px}
+.fl-item .sub{font-size:12.5px;color:var(--ink-soft)}
+.fl-item .sub b{color:var(--amber)}
+.fl-item .txt{min-width:0}
+
+/* ===== 视频卡片（两列图文） ===== */
+.video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.vcard{overflow:hidden;display:flex;flex-direction:column}
+.vcard .cover{position:relative;background:var(--cream-2)}
+.vcard .cover img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.vcard .dur{
+  position:absolute;right:10px;bottom:10px;background:rgba(63,42,29,.78);color:#fff;
+  font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:6px;
+}
+.vcard .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:9px;flex:1}
+.vcard h3{font-size:16.5px}
+.vcard p{font-size:13.5px;color:var(--ink-soft)}
+.vcard .tags{display:flex;gap:6px;flex-wrap:wrap}
+.vcard .tags span{
+  font-size:11.5px;font-weight:700;color:var(--amber-deep);
+  background:var(--cream-2);border-radius:6px;padding:2px 8px;
+}
+.vcard .author{display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;color:var(--ink-soft)}
+.vcard .avatar{
+  width:26px;height:26px;border-radius:50%;display:grid;place-items:center;
+  color:#fff;font-size:12px;font-weight:900;flex:none;
+}
+.actions{
+  display:flex;align-items:center;gap:8px;margin-top:auto;padding-top:10px;
+  border-top:1px dashed var(--line);flex-wrap:wrap;
+}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:8px;
+  font-size:12px;font-weight:700;color:var(--ink-soft);
+  padding:5px 10px;display:inline-flex;align-items:center;gap:5px;transition:.18s;
+}
+.act:hover{border-color:var(--amber-soft);color:var(--amber-deep);background:var(--cream)}
+.act.liked{background:#fff1e6;border-color:var(--amber-soft);color:var(--amber)}
+.act.faved{background:#fef3c7;border-color:#fbbf24;color:#b45309}
+.act svg{width:13px;height:13px}
+
+/* 视频文字列表 */
+.vlist{display:grid;gap:10px}
+.vlist-item{
+  display:flex;align-items:center;gap:16px;padding:14px 18px;
+  background:#fff;border:1px solid var(--line);border-radius:13px;transition:.2s;flex-wrap:wrap;
+}
+.vlist-item:hover{background:#fffdf7;border-color:var(--amber-soft)}
+.vlist-item .no{font-size:13px;font-weight:900;color:var(--amber);flex:none;width:26px}
+.vlist-item .content{flex:1;min-width:200px}
+.vlist-item h4{font-size:15px;margin-bottom:3px}
+.vlist-item .content p{font-size:12.5px;color:var(--ink-soft)}
+.vlist-item .data{display:flex;gap:12px;font-size:12px;color:var(--ink-soft);flex:none;font-weight:600}
+
+/* ===== 专题 ===== */
+.topic-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:22px;align-items:start}
+.topic-feature{overflow:hidden}
+.topic-feature .cover img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.topic-feature .body{padding:20px 22px}
+.status{
+  display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:800;
+  border-radius:999px;padding:3px 10px;margin-bottom:10px;
+}
+.status.on{background:#dcfce7;color:#15803d}
+.status.on i{width:6px;height:6px;border-radius:50%;background:#16a34a}
+.topic-feature h3{font-size:19px;margin-bottom:8px}
+.topic-feature p{font-size:14px;color:var(--ink-soft)}
+.topic-items{display:grid;gap:10px;margin-top:16px}
+.topic-items li{
+  display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:var(--ink-soft);
+  background:var(--cream);border-radius:9px;padding:9px 12px;font-weight:600;
+}
+.topic-items li b{color:var(--amber);flex:none;font-weight:900}
+.topic-side{display:grid;gap:14px}
+.topic-card{padding:18px 20px}
+.topic-card h3{font-size:16px;margin-bottom:6px}
+.topic-card p{font-size:13px;color:var(--ink-soft)}
+.topic-card .st{margin-top:10px;font-size:11.5px;font-weight:800;color:var(--amber);letter-spacing:.5px}
+
+/* ===== 创作者（双列简介） ===== */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.acard{display:flex;gap:16px;padding:20px;align-items:flex-start}
+.acard .ava{
+  width:58px;height:58px;border-radius:16px;flex:none;display:grid;place-items:center;
+  color:#fff;font-size:22px;font-weight:900;box-shadow:0 8px 18px rgba(124,45,18,.18);
+}
+.acard .info{min-width:0}
+.acard h3{font-size:16.5px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.acard h3 .role{
+  font-size:11px;font-weight:800;color:var(--amber-deep);background:var(--cream-2);
+  border-radius:6px;padding:1px 7px;
+}
+.acard .fields{font-size:12.5px;color:var(--amber);font-weight:800;margin:5px 0 7px}
+.acard p{font-size:13.5px;color:var(--ink-soft)}
+.acard .nums{display:flex;gap:16px;margin-top:10px;font-size:12px;color:var(--ink-soft);font-weight:700}
+.acard .nums b{color:var(--amber-deep);font-size:14px}
+.card-open{cursor:pointer}
+.author-more{font-size:12px;font-weight:800;color:var(--amber);margin-top:8px;display:inline-block;border:none;background:none;padding:0}
+
+/* ===== 评价（引用摘录 + 短评） ===== */
+.comment-mix{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.quote-feature{
+  background:linear-gradient(150deg,#7c2d12,#c2410c);
+  color:#fff7ed;border-radius:18px;padding:30px 28px;position:relative;overflow:hidden;
+}
+.quote-feature .qm{font-size:52px;line-height:.8;color:#fde68a;font-family:Georgia,serif;opacity:.9}
+.quote-feature p{font-size:16px;line-height:1.85;margin:14px 0 18px;font-weight:600}
+.quote-feature .who{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:800;color:#fde68a}
+.quote-feature .who .dot{width:30px;height:30px;border-radius:50%;background:rgba(253,230,138,.22);display:grid;place-items:center;color:#fde68a}
+.cmlist{display:grid;gap:12px}
+.cm{
+  background:#fff;border:1px solid var(--line);border-radius:13px;padding:15px 17px;
+}
+.cm .top{display:flex;align-items:center;gap:9px;margin-bottom:6px;flex-wrap:wrap}
+.cm .nm{font-size:13.5px;font-weight:800}
+.cm .time{font-size:11.5px;color:#a98a70}
+.cm .stars{margin-left:auto;color:#f59e0b;font-size:12px;letter-spacing:1px}
+.cm p{font-size:13.5px;color:var(--ink-soft)}
+.cm .re{font-size:11.5px;color:var(--amber);font-weight:800;margin-top:6px}
+
+/* ===== 图文索引 ===== */
+.index-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.icard{overflow:hidden;display:flex;flex-direction:column}
+.icard .th img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.icard .body{padding:16px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.icard .k{font-size:11.5px;font-weight:800;letter-spacing:1px;color:var(--amber)}
+.icard h3{font-size:15.5px}
+.icard p{font-size:13px;color:var(--ink-soft)}
+.icard .foot{margin-top:auto;font-size:12px;color:#a98a70;font-weight:600;padding-top:6px}
+
+/* ===== 数字榜单 ===== */
+.board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.board-col{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:var(--shadow)}
+.board-col h3{font-size:16px;display:flex;align-items:center;gap:8px;margin-bottom:14px}
+.board-col h3 .b{
+  width:24px;height:24px;border-radius:7px;display:grid;place-items:center;
+  font-size:12px;color:#fff;background:linear-gradient(135deg,var(--amber),#ea580c);
+}
+.board-col ol{display:grid;gap:10px}
+.board-col li{display:flex;align-items:center;gap:10px;font-size:13.5px}
+.board-col li .r{width:20px;font-weight:900;color:var(--amber);flex:none}
+.board-col li .t{flex:1;min-width:0;font-weight:700}
+.board-col li .v{font-size:12px;color:var(--ink-soft);font-weight:700;flex:none}
+
+/* ===== 灵感工具箱 ===== */
+.inspire{
+  background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;box-shadow:var(--shadow);
+}
+.inspire-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.ins-item{
+  background:var(--cream);border:1px dashed var(--amber-soft);border-radius:13px;padding:16px;
+}
+.ins-item h4{font-size:14px;margin-bottom:6px;color:var(--amber-deep)}
+.ins-item p{font-size:13px;color:var(--ink-soft)}
+.ins-item code{
+  display:inline-block;margin-top:8px;background:#fff;border:1px solid var(--line);
+  border-radius:6px;padding:2px 8px;font-size:12px;color:var(--amber);font-weight:700;
+}
+
+/* ===== 动态 / 合作 / FAQ ===== */
+.two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;align-items:start}
+.news{display:grid;gap:10px}
+.news li{
+  display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:14px 16px;font-size:13.5px;
+}
+.news li time{flex:none;font-size:12px;font-weight:800;color:var(--amber);font-family:Georgia,serif;letter-spacing:.5px}
+.news li .c{min-width:0}
+.news li b{display:block;font-size:14px;margin-bottom:2px}
+.news li .c p{font-size:12.5px;color:var(--ink-soft)}
+.partners{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.partner{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;
+  display:flex;align-items:center;gap:12px;transition:.2s;
+}
+.partner:hover{border-color:var(--amber-soft);background:var(--cream)}
+.partner .lg{
+  width:38px;height:38px;border-radius:10px;flex:none;display:grid;place-items:center;
+  color:#fff;font-weight:900;font-size:15px;
+}
+.partner .nm{font-size:13.5px;font-weight:800;line-height:1.3}
+.partner .nm small{display:block;font-size:11.5px;color:var(--ink-soft);font-weight:500}
+.faq{display:grid;gap:10px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:0 18px;transition:.2s;
+}
+details[open]{border-color:var(--amber-soft);background:#fffdf7}
+details summary{
+  cursor:pointer;list-style:none;padding:15px 0;font-size:14.5px;font-weight:800;
+  display:flex;align-items:center;gap:10px;color:var(--ink);
+}
+details summary::-webkit-details-marker{display:none}
+details summary::before{
+  content:"+";width:20px;height:20px;border-radius:6px;flex:none;
+  background:var(--cream-2);color:var(--amber-deep);display:grid;place-items:center;
+  font-weight:900;font-size:14px;transition:.2s;
+}
+details[open] summary::before{content:"−";background:var(--amber);color:#fff}
+details .ans{padding:0 0 16px 30px;font-size:13.5px;color:var(--ink-soft)}
+
+/* ===== 投稿 CTA ===== */
+.cta{
+  background:
+    radial-gradient(600px 260px at 12% 10%,rgba(253,186,116,.32),transparent 60%),
+    linear-gradient(135deg,var(--amber-deep),#9a3412 55%,var(--amber));
+  border-radius:22px;color:#fff7ed;padding:42px 36px;
+  display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:26px;align-items:center;
+}
+.cta h2{font-size:clamp(21px,2.6vw,27px);margin-bottom:10px;color:#fff}
+.cta p{font-size:14.5px;opacity:.92;line-height:1.85}
+.cta-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.cta .btn-primary{background:#fff;color:var(--amber-deep);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.cta .btn-primary:hover{background:#fff7ed}
+.cta .btn-line{border-color:rgba(255,237,213,.6);color:#fff7ed;background:transparent}
+.cta .btn-line:hover{background:rgba(255,237,213,.16)}
+.cta-box{
+  background:rgba(255,247,237,.12);border:1px solid rgba(253,186,116,.4);
+  border-radius:16px;padding:20px;backdrop-filter:blur(4px);
+}
+.cta-box h3{font-size:15px;color:#fde68a;margin-bottom:10px}
+.cta-box ul{display:grid;gap:8px;font-size:13px;font-weight:600}
+.cta-box li{display:flex;gap:8px;align-items:flex-start}
+.cta-box li::before{content:"✓";color:#fde68a;font-weight:900}
+
+/* ===== 关键词解析 ===== */
+.analysis{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.analysis-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}
+.a-block h3{font-size:17.5px;margin-bottom:10px;display:flex;align-items:center;gap:9px}
+.a-block h3 .n{
+  width:26px;height:26px;flex:none;border-radius:8px;background:var(--cream-2);
+  color:var(--amber-deep);display:grid;place-items:center;font-size:13px;font-weight:900;
+}
+.a-block p{font-size:14px;color:var(--ink-soft);margin-bottom:11px}
+.a-block p b{color:var(--amber-deep)}
+.a-full{grid-column:1/-1}
+.a-full p{columns:2 240px;column-gap:32px}
+
+/* ===== 页脚 ===== */
+footer.site{
+  background:#2b1a10;color:#e9d5bf;padding:56px 0 0;margin-top:0;
+}
+.foot-grid{
+  display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,.8fr));
+  gap:32px;padding-bottom:38px;border-bottom:1px solid rgba(233,213,191,.14);
+}
+.foot-brand .logo{margin-bottom:14px}
+.foot-brand .logo .name{color:#fff7ed}
+.foot-brand .logo .name small{color:#b79377}
+.foot-brand p{font-size:13px;color:#b79377;line-height:1.85;max-width:320px}
+.foot-social{display:flex;gap:10px;margin-top:16px}
+.foot-social a{
+  width:34px;height:34px;border-radius:9px;background:rgba(233,213,191,.1);
+  display:grid;place-items:center;font-size:12px;font-weight:800;color:#e9d5bf;transition:.2s;
+}
+.foot-social a:hover{background:var(--amber);color:#fff}
+.foot-col h4{font-size:14px;color:#fde68a;margin-bottom:14px;letter-spacing:.5px}
+.foot-col ul{display:grid;gap:9px}
+.foot-col a{font-size:13px;color:#b79377;transition:.18s}
+.foot-col a:hover{color:#fde68a}
+.foot-bottom{
+  padding:20px 0 26px;display:flex;justify-content:space-between;gap:14px;
+  font-size:12.5px;color:#9c7f66;flex-wrap:wrap;align-items:center;
+}
+.foot-bottom .links{display:flex;gap:16px;flex-wrap:wrap}
+.foot-bottom .links a:hover{color:#fde68a}
+
+/* ===== Toast / 弹窗 / 回顶 ===== */
+.toast{
+  position:fixed;left:50%;bottom:36px;transform:translate(-50%,20px);
+  background:#3f2a1d;color:#fff7ed;font-size:13.5px;font-weight:700;
+  padding:11px 22px;border-radius:11px;box-shadow:0 14px 32px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:.28s;z-index:200;
+}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+.modal-mask{
+  position:fixed;inset:0;background:rgba(43,26,16,.55);backdrop-filter:blur(3px);
+  z-index:120;display:none;place-items:center;padding:20px;
+}
+.modal-mask.on{display:grid}
+.modal{
+  background:#fffdfa;border-radius:20px;max-width:460px;width:100%;
+  padding:28px;box-shadow:0 30px 60px rgba(0,0,0,.3);animation:pop .25s ease;
+  max-height:86vh;overflow:auto;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{font-size:19px;margin-bottom:8px}
+.modal .m-sub{font-size:13px;color:var(--ink-soft);margin-bottom:18px}
+.modal label{display:block;font-size:13px;font-weight:800;margin-bottom:6px;color:var(--amber-deep)}
+.modal input,.modal textarea,.modal select{
+  width:100%;border:1px solid var(--line);background:var(--cream);border-radius:10px;
+  padding:10px 12px;font-size:13.5px;font-family:inherit;outline:none;margin-bottom:14px;color:var(--ink);
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--amber-soft);background:#fff}
+.modal textarea{min-height:88px;resize:vertical}
+.modal .m-actions{display:flex;gap:10px;justify-content:flex-end}
+.modal .close{
+  float:right;border:0;background:var(--cream-2);color:var(--ink-soft);
+  width:30px;height:30px;border-radius:9px;font-size:16px;line-height:1;display:grid;place-items:center;
+}
+.modal .close:hover{background:var(--amber);color:#fff}
+
+.to-top{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:14px;
+  background:#fff;border:1px solid var(--line);box-shadow:0 10px 26px rgba(124,45,18,.18);
+  display:grid;place-items:center;z-index:90;opacity:0;pointer-events:none;transition:.25s;
+  color:var(--amber-deep);font-size:18px;font-weight:900;
+}
+.to-top.on{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--amber);color:#fff;border-color:var(--amber)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .about-grid,.focus-grid,.topic-grid,.comment-mix,.analysis-grid,.cta{grid-template-columns:1fr}
+  .index-grid,.board,.video-grid,.author-grid,.inspire-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  nav.main{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    flex-direction:column;padding:12px 20px 18px;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 30px rgba(124,45,18,.1);gap:2px;}
+  nav.main.open{display:flex}
+  nav.main a{padding:10px 12px;font-size:15px}
+  .search-box{display:none}
+  .burger{display:grid}
+  .hero-tag{left:0;bottom:14px}
+}
+@media (max-width:760px){
+  html{scroll-padding-top:108px}
+  section{padding:44px 0}
+  .index-grid,.board,.video-grid,.author-grid,.inspire-grid,.two-col,
+  .foot-grid,.hero-stats,.mini-metrics,.about-points{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .mini-metrics{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .foot-grid{gap:24px}
+  .foot-bottom{flex-direction:column;align-items:flex-start}
+  .cta{padding:30px 22px}
+  .a-full p{columns:1}
+  .fl-item{gap:10px;padding:13px}
+  .acard{padding:16px}
+  .announce{font-size:12px;padding:8px 14px}
+  .announce .more{display:none}
+  .nav-inner{padding:10px 14px}
+  .wrap{padding:0 14px}
+  .hero-tag{padding:9px 13px}
+  .hero-tag .ring{width:32px;height:32px}
+  .hero-tag .ring span{width:24px;height:24px;font-size:10px}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;gap:8px}
+  .stat{padding:11px 6px}
+  .stat .num{font-size:20px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-wrap">
+  <div class="announce">
+    <span class="dot"></span>
+    <span class="txt"><b>官方发布</b> · 12月「闭门一家欢·冬日团圆季」专题上线，冷淑珍导演新作《一桌人间》首发，同步开放家庭影像征集报名通道。</span>
+    <button class="more" id="announceMore">查看更新</button>
+  </div>
+  <header class="site">
+    <div class="nav-inner">
+      <a class="logo" href="#top">
+        <span class="mark">
+          <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <path d="M18 42c0-9 6-15 14-15s14 6 14 15" stroke="#fff7ed" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="24" cy="24" r="4" fill="#fdba74"/>
+            <circle cx="40" cy="24" r="4" fill="#fdba74"/>
+            <rect x="9" y="44" width="46" height="8" rx="4" fill="#fff7ed"/>
+          </svg>
+        </span>
+        <span class="name">合家欢闭门一家欢<small>HOME·UNION STUDIO</small></span>
+      </a>
+      <nav class="main" id="mainNav">
+        <a href="#about">关于品牌</a>
+        <a href="#focus">焦点内容</a>
+        <a href="#videos">精品视频</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#comments">用户口碑</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">帮助中心</a>
+      </nav>
+      <div class="search-box">
+        <input id="searchInput" type="text" placeholder="搜索家庭影像 / 冷淑珍 / 团圆" aria-label="站内搜索">
+        <button id="searchBtn">搜索</button>
+      </div>
+      <button class="btn-ghost" id="submitTop">投稿入口</button>
+      <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="search-feedback"><div class="tip" id="searchTip"></div></div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- ===== 首屏 ===== -->
+  <section class="hero" id="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="badge"><i></i>合家欢闭门一家欢 · 官方网站</span>
+          <h1>合家欢闭门一家欢冷淑珍<span class="hl"></span></h1>
+          <p class="hero-lead">把一桌饭、一盏灯、一家人，拍成值得反复观看的高清原创影像。</p>
+          <p class="hero-intro"><b>合家欢闭门一家欢</b>是国内专注家庭亲情影像的品牌平台，由导演冷淑珍发起。我们以「闭门」为方法，以「一家欢」为愿景，为企业与创作者搭建高品质内容生态，持续运营一个真实、温暖、有力量的影像社区。</p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#videos">观看本期精品内容</a>
+            <button class="btn-line" id="submitHero">上传我的家庭作品</button>
+            <a class="btn-line" href="#about">了解品牌故事</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat"><div class="num">1,286<span>部</span></div><div class="lb">原创家庭影像</div></div>
+            <div class="stat"><div class="num">37.6<span>万</span></div><div class="lb">社区创作者</div></div>
+            <div class="stat"><div class="num">98.2<span>%</span></div><div class="lb">用户口碑好评</div></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 550'%3E%3Cdefs%3E%3ClinearGradient id='bg1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23fff1e0'/%3E%3Cstop offset='0.55' stop-color='%23fcd9b0'/%3E%3Cstop offset='1' stop-color='%23e8834a'/%3E%3C/linearGradient%3E%3ClinearGradient id='lamp' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ffe8b0'/%3E%3Cstop offset='1' stop-color='%23f5a623'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='550' fill='url(%23bg1)'/%3E%3Ccircle cx='620' cy='120' r='130' fill='%23fff' opacity='0.28'/%3E%3Ccircle cx='620' cy='120' r='86' fill='%23fff' opacity='0.2'/%3E%3Crect x='90' y='250' width='620' height='30' rx='14' fill='%238a4a25'/%3E%3Crect x='140' y='280' width='28' height='170' fill='%236b3a1e'/%3E%3Crect x='632' y='280' width='28' height='170' fill='%236b3a1e'/%3E%3Ccircle cx='240' cy='232' r='34' fill='%23fbe0c0'/%3E%3Cpath d='M206 232a34 34 0 0 1 68 0v10h-68z' fill='%23422f22'/%3E%3Crect x='214' y='266' width='52' height='78' rx='18' fill='%23d9663a'/%3E%3Ccircle cx='380' cy='222' r='30' fill='%23fbe0c0'/%3E%3Cpath d='M350 222a30 30 0 0 1 60 0v9h-60z' fill='%23553a26'/%3E%3Crect x='356' y='252' width='48' height='86' rx='16' fill='%23cf5b34'/%3E%3Ccircle cx='500' cy='228' r='26' fill='%23fbe0c0'/%3E%3Cpath d='M474 228a26 26 0 0 1 52 0v8h-52z' fill='%234a3324'/%3E%3Crect x='478' y='256' width='44' height='80' rx='14' fill='%23e07a45'/%3E%3Crect x='150' y='180' width='14' height='70' fill='%23f5a623'/%3E%3Cpath d='M120 250h74l-18 40h-38z' fill='url(%23lamp)'/%3E%3Ccircle cx='157' cy='298' r='26' fill='%23ffe3a3' opacity='0.7'/%3E%3Crect x='250' y='212' width='44' height='10' rx='5' fill='%23fff' opacity='0.85'/%3E%3Crect x='392' y='204' width='38' height='9' rx='4' fill='%23fff' opacity='0.7'/%3E%3Crect x='508' y='212' width='34' height='8' rx='4' fill='%23fff' opacity='0.7'/%3E%3Crect x='60' y='430' width='680' height='12' rx='6' fill='%23b9744a' opacity='0.4'/%3E%3C/svg%3E" alt="合家欢闭门一家欢家庭餐桌暖光场景主视觉" width="800" height="550">
+          </div>
+          <div class="play-dot" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="#c2410c"><path d="M8 5v14l11-7z"/></svg>
+          </div>
+          <div class="hero-tag">
+            <span class="ring"><span>72%</span></span>
+            <span class="tt">本期专题《一桌人间》<small>冷淑珍 导演 · 4K 高清 · 8 集</small></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 品牌简介 ===== -->
+  <section class="brand-about" id="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="about-text">
+          <div class="sec-head" style="margin-bottom:16px">
+            <div>
+              <div class="eyebrow">BRAND STORY</div>
+              <h2>关于<em>合家欢闭门一家欢</em></h2>
+            </div>
+          </div>
+          <p><b>合家欢闭门一家欢</b>是一家以家庭影像为核心的视频品牌企业，深耕亲情记录垂直领域。我们相信，最值得被高清保存的画面，往往发生在一扇门关起来的时刻——一桌热饭、一句唠叨、一次久别重逢的沉默。</p>
+          <p>作为官方网站，我们为创作者提供从拍摄脚本、剪辑模板到分发推广的完整内容生态，为企业提供品牌故事片、年度家庭日、员工亲情关怀等专业影像服务。平台坚持原创与正版授权，所有内容均经过品质审核，致力于成为家庭影像领域的用户首选平台。</p>
+          <p>品牌由导演冷淑珍于多年前发起，以「闭门一家欢」系列作品建立起行业影响力。我们持续运营社区、举办影像征集比赛与线下放映会，让每一个普通家庭都有机会被看见、被记住、被温柔以待。</p>
+          <div class="about-points">
+            <div class="point"><i>◆</i>原创高清家庭影像内容库</div>
+            <div class="point"><i>◆</i>创作者孵化与分成计划</div>
+            <div class="point"><i>◆</i>企业家庭日影像定制服务</div>
+            <div class="point"><i>◆</i>全年社区征集与放映活动</div>
+          </div>
+        </div>
+        <div class="about-side">
+          <div class="about-quote">
+            <h3>品牌使命</h3>
+            <p>让「关起门来的一家欢」被认真记录。我们不追逐猎奇，只把镜头留给真实的餐桌、真实的人，用匠心剪辑把日常变成可以被传承的家庭档案。</p>
+            <div class="sig">—— 冷淑珍 · 品牌发起人 / 导演</div>
+          </div>
+          <div class="mini-metrics">
+            <div><div class="n">9年</div><div class="l">持续运营</div></div>
+            <div><div class="n">312城</div><div class="l">内容覆盖</div></div>
+            <div><div class="n">46项</div><div class="l">行业荣誉</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 焦点内容 ===== -->
+  <section id="focus">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow">FOCUS · 本期焦点</div>
+          <h2>合家欢闭门一家欢 <em>焦点内容</em></h2>
+          <p class="desc">编辑部从本周上新的原创作品中精选重点推荐，配以完整文字摘要，方便你快速判断是否值得与家人一起观看。</p>
+        </div>
+        <a class="link-more" href="#videos">查看全部精品内容 →</a>
+      </div>
+      <div class="focus-grid">
+        <article class="card focus-main">
+          <div class="cover">
+            <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Cdefs%3E%3ClinearGradient id='f1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232b1a10'/%3E%3Cstop offset='1' stop-color='%237c2d12'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='360' fill='url(%23f1)'/%3E%3Ccircle cx='520' cy='86' r='60' fill='%23f5a623' opacity='0.5'/%3E%3Crect x='60' y='230' width='520' height='16' rx='8' fill='%23c98a52'/%3E%3Crect x='110' y='246' width='18' height='90' fill='%238a4a25'/%3E%3Crect x='512' y='246' width='18' height='90' fill='%238a4a25'/%3E%3Ccircle cx='200' cy='216' r='24' fill='%23f3d2ac'/%3E%3Crect x='176' y='240' width='48' height='58' rx='16' fill='%23e07a45'/%3E%3Ccircle cx='330' cy='206' r='24' fill='%23f3d2ac'/%3E%3Crect x='306' y='230' width='48' height='64' rx='16' fill='%23cf5b34'/%3E%3Ccircle cx='452' cy='214' r='22' fill='%23f3d2ac'/%3E%3Crect x='430' y='236' width='44' height='60' rx='14' fill='%23b34a28'/%3E%3Crect x='150' y='170' width='10' height='44' fill='%23f5a623'/%3E%3Ccircle cx='155' cy='214' r='18' fill='%23ffe3a3' opacity='0.65'/%3E%3Crect x='86' y='96' width='220' height='10' rx='5' fill='%23fff' opacity='0.22'/%3E%3Crect x='86' y='120' width='150' height='8' rx='4' fill='%23fff' opacity='0.14'/%3E%3C/svg%3E" alt="冷淑珍导演作品一桌人间纪录片封面" width="640" height="360">
+            <div class="tagbar">
+              <span class="pill dark">冷淑珍 新作</span>
+              <span class="pill">纪录片</span>
+              <span class="pill">4K 高清</span>
+            </div>
+          </div>
+          <div class="body">
+            <h3>《一桌人间》第1集：母亲把最后一块鱼夹给了谁</h3>
+            <p>冷淑珍用一整年跟拍六个普通家庭的晚餐。这一集里，镜头只对准一张圆桌：菜是普通的红烧鱼，人是普通的三代人。当长辈习惯性地把鱼腹夹给晚辈，一个关于「让」与「被让」的家庭秩序就此显影。这不是一部关于美食的作品，而是一部关于谁总在最后吃饭的作品。</p>
+            <div class="meta">
+              <span>导演：冷淑珍</span><span>时长 26:14</span><span>播放 12.8 万</span><span>收藏 9,412</span>
+            </div>
+            <div class="actions">
+              <button class="act" data-like>♥ <span>3,208</span> 点赞</button>
+              <button class="act" data-fav>☆ 收藏</button>
+              <button class="act" data-copy>⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <div class="focus-list">
+          <article class="fl-item">
+            <span class="idx">02</span>
+            <div class="txt">
+              <h4>《奶奶的厨房只有三平米》</h4>
+              <p class="sub">作者 <b>林晚照</b> · 家庭纪录 · 播放 8.6 万 · 标签：日常记录 / 治愈影像</p>
+            </div>
+          </article>
+          <article class="fl-item">
+            <span class="idx">03</span>
+            <div class="txt">
+              <h4>《过年不回家的人，在视频里吃了顿团圆饭》</h4>
+              <p class="sub">作者 <b>周小满</b> · 城市探索 · 播放 7.2 万 · 标签：情感故事 / 春节</p>
+            </div>
+          </article>
+          <article class="fl-item">
+            <span class="idx">04</span>
+            <div class="txt">
+              <h4>《一家四口的年度影像归档流程》</h4>
+              <p class="sub">作者 <b>陈默存</b> · 实用技巧 · 播放 5.9 万 · 标签：教程干货 / 家居收纳</p>
+            </div>
+          </article>
+          <article class="fl-item">
+            <span class="idx">05</span>
+            <div class="txt">
+              <h4>《外公的收音机修了三天，只为听一段旧戏曲》</h4>
+              <p class="sub">作者 <b>苏念慈</b> · 人物访谈 · 播放 4.7 万 · 标签：品牌故事 / 在地文化</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 视频区（两列图文卡片 + 文字列表） ===== -->
+  <section id="videos" style="background:linear-gradient(180deg,transparent,#fff5e8 40%,transparent)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow">VIDEO · 精品内容</div>
+          <h2>合家欢闭门一家欢 <em>视频精选</em></h2>
+          <p class="desc">每一条内容都标注作者、数据与操作入口。重点作品配封面图，其余以文字列表呈现，减少图片堆叠，方便快速浏览。</p>
+        </div>
+        <a class="link-more" href="#topics">进入专题页 →</a>
+      </div>
+      <div class="video-grid">
+        <article class="card vcard">
+          <div class="cover">
+            <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Cdefs%3E%3ClinearGradient id='v1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23fde8c8'/%3E%3Cstop offset='1' stop-color='%23e98b4a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='360' fill='url(%23v1)'/%3E%3Crect x='0' y='250' width='640' height='110' fill='%23b96a3a' opacity='0.45'/%3E%3Crect x='90' y='150' width='180' height='120' rx='10' fill='%23fff7ed'/%3E%3Crect x='90' y='150' width='180' height='30' rx='10' fill='%23c2410c'/%3E%3Ccircle cx='180' cy='205' r='28' fill='%23c2410c' opacity='0.5'/%3E%3Crect x='330' y='120' width='14' height='160' fill='%236b3a1e'/%3E%3Ccircle cx='337' cy='104' r='40' fill='%23ffe3a3'/%3E%3Ccircle cx='337' cy='104' r='26' fill='%23f5a623'/%3E%3Crect x='420' y='190' width='150' height='90' rx='8' fill='%23fbe0c0'/%3E%3Crect x='440' y='212' width='110' height='8' rx='4' fill='%23c2410c' opacity='0.5'/%3E%3Crect x='440' y='232' width='80' height='8' rx='4' fill='%23c2410c' opacity='0.35'/%3E%3Crect x='440' y='252' width='95' height='8' rx='4' fill='%23c2410c' opacity='0.35'/%3E%3C/svg%3E" alt="奶奶的三平米厨房灶台与暖色窗光" width="640" height="360">
+            <span class="dur">18:42</span>
+          </div>
+          <div class="body">
+            <h3>奶奶的厨房只有三平米，装下了我们一家十口</h3>
+            <p>一台老式燃气灶、一口铁锅、三平米转身都难的空间，却维持了一家十口三十年的口味记忆。作者记录奶奶备年菜的完整流程，也记录了她说「锅小，心不小」的那句话。</p>
+            <div class="tags"><span>日常记录</span><span>治愈影像</span><span>老人</span></div>
+            <div class="author"><span class="avatar" style="background:#c2410c">林</span> 林晚照 · 家庭纪录创作者</div>
+            <div class="actions">
+              <button class="act" data-like>♥ <span>1,842</span></button>
+              <button class="act" data-fav>☆ 收藏</button>
+              <button class="act" data-comment>💬 评论</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card vcard">
+          <div class="cover">
+            <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Cdefs%3E%3ClinearGradient id='v2' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23264d4d'/%3E%3Cstop offset='1' stop-color='%23a5653a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='360' fill='url(%23v2)'/%3E%3Ccircle cx='500' cy='80' r='46' fill='%23fde8c8' opacity='0.35'/%3E%3Crect x='70' y='110' width='170' height='180' rx='6' fill='%233a2a20'/%3E%3Crect x='90' y='130' width='130' height='80' rx='4' fill='%23f5c98a' opacity='0.75'/%3E%3Ccircle cx='155' cy='170' r='24' fill='%23fff3e0'/%3E%3Crect x='280' y='160' width='240' height='130' rx='8' fill='%23f3d2ac' opacity='0.9'/%3E%3Ccircle cx='360' cy='230' r='20' fill='%23c2410c' opacity='0.55'/%3E%3Ccircle cx='430' cy='230' r='20' fill='%23c2410c' opacity='0.4'/%3E%3Crect x='300' y='180' width='90' height='8' rx='4' fill='%238a4a25' opacity='0.5'/%3E%3Crect x='70' y='300' width='500' height='10' rx='5' fill='%23fff' opacity='0.2'/%3E%3C/svg%3E" alt="出租屋里视频通话吃团圆饭的年轻人" width="640" height="360">
+            <span class="dur">12:08</span>
+          </div>
+          <div class="body">
+            <h3>过年不回家的人，在视频里吃了顿团圆饭</h3>
+            <p>三个留在一线城市的年轻人，各自点了家乡菜，把手机架起来对着摄像头吃年夜饭。笑声、信号卡顿、突然安静的那几秒，构成了另一种真实的团圆。作者说：镜头是桥，不是墙。</p>
+            <div class="tags"><span>情感故事</span><span>城市探索</span><span>春节</span></div>
+            <div class="author"><span class="avatar" style="background:#0f766e">周</span> 周小满 · 城市观察创作者</div>
+            <div class="actions">
+              <button class="act" data-like>♥ <span>2,406</span></button>
+              <button class="act" data-fav>☆ 收藏</button>
+              <button class="act" data-comment>💬 评论</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="vlist" style="margin-top:22px">
+        <div class="vlist-item">
+          <span class="no">01</span>
+          <div class="content">
+            <h4>一家四口的年度影像归档流程｜从拍摄到成片的 7 步</h4>
+            <p>作者：陈默存 · 标签：教程干货 / 实用技巧 · 全程演示手机与相机双机位、命名规范与家庭云盘整理。</p>
+          </div>
+          <div class="data"><span>播放 5.9万</span><span>♥ 1,120</span><span>☆ 860</span></div>
+          <button class="act" data-comment>评论</button>
+        </div>
+        <div class="vlist-item">
+          <span class="no">02</span>
+          <div class="content">
+            <h4>外公的收音机修了三天，只为听一段旧戏曲</h4>
+            <p>作者：苏念慈 · 标签：人物访谈 / 在地文化 · 一段关于手艺、记忆与陪伴的慢节奏访谈，片长 32 分钟。</p>
+          </div>
+          <div class="data"><span>播放 4.7万</span><span>♥ 986</span><span>☆ 712</span></div>
+          <button class="act" data-like>点赞</button>
+        </div>
+        <div class="vlist-item">
+          <span class="no">03</span>
+          <div class="content">
+            <h4>闭门一家欢·创作幕后：冷淑珍怎么选一个家庭的餐桌</h4>
+            <p>作者：合家欢编辑部 · 标签：创作幕后 / 品牌故事 · 披露选角标准、伦理授权与拍摄现场的三条底线。</p>
+          </div>
+          <div class="data"><span>播放 3.8万</span><span>♥ 1,304</span><span>☆ 640</span></div>
+          <button class="act" data-fav>收藏</button>
+        </div>
+        <div class="vlist-item">
+          <span class="no">04</span>
+          <div class="content">
+            <h4>亲子成长记录：把孩子的每天 10 秒剪成一年</h4>
+            <p>作者：夏知遥 · 标签：亲子成长 / 剪辑思路 · 提供可直接套用的时间轴模板与字幕规范。</p>
+          </div>
+          <div class="data"><span>播放 3.1万</span><span>♥ 742</span><span>☆ 588</span></div>
+          <button class="act" data-copy>复制链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 专题企划 ===== -->
+  <section id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow">SERIES · 专题企划</div>
+          <h2>合家欢闭门一家欢 <em>专题企划</em></h2>
+          <p class="desc">以专题方式长期深耕家庭主题，每个专题包含完整内容条目与更新状态，持续运营、持续更新。</p>
+        </div>
+      </div>
+      <div class="topic-grid">
+        <article class="card topic-feature">
+          <div class="cover">
+            <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Cdefs%3E%3ClinearGradient id='t1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23522411'/%3E%3Cstop offset='1' stop-color='%23e08a4f'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='360' fill='url(%23t1)'/%3E%3Ccircle cx='320' cy='180' r='110' fill='%23fff3e0' opacity='0.16'/%3E%3Ccircle cx='320' cy='180' r='72' fill='%23fde8c8' opacity='0.28'/%3E%3Cpath d='M254 196c0-36 30-64 66-64s66 28 66 64' stroke='%23fff3e0' stroke-width='9' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='286' cy='150' r='13' fill='%23fde8c8'/%3E%3Ccircle cx='354' cy='150' r='13' fill='%23fde8c8'/%3E%3Crect x='170' y='286' width='300' height='16' rx='8' fill='%23fff3e0' opacity='0.5'/%3E%3Crect x='210' y='228' width='60' height='58' rx='10' fill='%23e07a45'/%3E%3Crect x='370' y='228' width='60' height='58' rx='10' fill='%23cf5b34'/%3E%3C/svg%3E" alt="冬日团圆季专题系列主视觉" width="640" height="360">
+          </div>
+          <div class="body">
+            <span class="status on"><i></i>更新中 · 已上线 8 集</span>
+            <h3>冬日团圆季：闭门一家欢·一桌人间</h3>
+            <p>由冷淑珍担任总导演的年度专题。我们走进不同城市、不同结构的家庭，只用一顿饭的时间，记录中国家庭最真实的情感肌理。专题同步开放用户投稿，优秀作品将进入官方放映会名单。</p>
+            <ul class="topic-items">
+              <li><b>01</b> 第1集《母亲把最后一块鱼夹给了谁》· 已上线</li>
+              <li><b>02</b> 第2集《三代人第一次一起包饺子》· 已上线</li>
+              <li><b>03</b> 第3集《父亲学会了用手机拍菜》· 12月8日上线</li>
+            </ul>
+          </div>
+        </article>
+        <div class="topic-side">
+          <article class="card topic-card">
+            <h3>「一年十秒」亲子成长计划</h3>
+            <p>鼓励父母每天为孩子拍 10 秒，一年后自动生成年度短片。专题提供模板、字幕与配乐建议，帮助家庭形成长期记录习惯。</p>
+            <div class="st">状态：长期征集 · 报名中</div>
+          </article>
+          <article class="card topic-card">
+            <h3>「老手艺人的一天」在地文化企划</h3>
+            <p>走进木作、修表、补锅、裁缝等老手艺家庭，记录技艺如何在两代人之间传递或中断，已合作 12 座城市。</p>
+            <div class="st">状态：更新中 · 已上线 5 集</div>
+          </article>
+          <article class="card topic-card">
+            <h3>「出租屋里的年味」青年合住影像</h3>
+            <p>关注在外打拼的年轻人如何自己创造仪式感，专题以短纪录片与图文索引结合，形成可参考的生活攻略。</p>
+            <div class="st">状态：已完结 · 全 6 集</div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 创作者矩阵（双列） ===== -->
+  <section id="authors" style="background:linear-gradient(180deg,#fff5e8,transparent)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow">CREATORS · 创作者矩阵</div>
+          <h2>合家欢闭门一家欢 <em>社区创作者</em></h2>
+          <p class="desc">来自不同城市与职业的创作者，用各自的镜头语言守护家庭记忆。点击卡片可查看创作者档案。</p>
+        </div>
+        <button class="link-more" id="authorMore" style="background:none;border:none;border-bottom:2px solid var(--amber-soft);padding:0 0 2px">加入创作者计划 →</button>
+      </div>
+      <div class="author-grid">
+        <article class="card acard card-open" data-author="冷淑珍">
+          <span class="ava" style="background:linear-gradient(135deg,#7c2d12,#e07a45)">冷</span>
+          <div class="info">
+            <h3>冷淑珍 <span class="role">品牌发起人</span></h3>
+            <div class="fields">家庭纪录 · 人物访谈 · 总导演</div>
+            <p>纪录片导演，长期跟拍中国家庭的餐桌与厨房。主张「不打扰的记录」，坚持先建立信任再开机。代表作《一桌人间》《闭门》系列，作品累计播放超过两千万次，是平台内容标准的主要制定者。</p>
+            <div class="nums"><span>作品 <b>86</b></span><span>粉丝 <b>24.6万</b></span></div>
+            <button class="author-more">查看档案</button>
+          </div>
+        </article>
+        <article class="card acard card-open" data-author="林晚照">
+          <span class="ava" style="background:linear-gradient(135deg,#c2410c,#f59e0b)">林</span>
+          <div class="info">
+            <h3>林晚照 <span class="role">签约创作者</span></h3>
+            <div class="fields">日常记录 · 治愈影像</div>
+            <p>原本是护士，因为记录奶奶做饭开始拍视频。擅长自然光与长镜头，作品节奏缓慢但不沉闷。她认为家庭影像最重要的不是设备，而是愿意等待的那份耐心，曾获年度口碑作品奖。</p>
+            <div class="nums"><span>作品 <b>54</b></span><span>粉丝 <b>11.2万</b></span></div>
+            <button class="author-more">查看档案</button>
+          </div>
+        </article>
+        <article class="card acard card-open" data-author="陈默存">
+          <span class="ava" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">陈</span>
+          <div class="info">
+            <h3>陈默存 <span class="role">效率作者</span></h3>
+            <div class="fields">教程干货 · 实用技巧</div>
+            <p>程序员出身，把家庭影像整理成一套可执行的工作流。从命名规则、云盘结构到年度归档模板，他的教程被很多家庭直接照搬使用。风格清晰利落，常用流程图替代冗长讲解。</p>
+            <div class="nums"><span>作品 <b>41</b></span><span>粉丝 <b>8.9万</b></span></div>
+            <button class="author-more">查看档案</button>
+          </div>
+        </article>
+        <article class="card acard card-open" data-author="周小满">
+          <span class="ava" style="background:linear-gradient(135deg,#4338ca,#818cf8)">周</span>
+          <div class="info">
+            <h3>周小满 <span class="role">城市观察者</span></h3>
+            <div class="fields">城市探索 · 情感故事</div>
+            <p>在一线城市租房七年，记录同龄人如何在外地重建「家」。擅长把采访藏进日常对话，让受访者在镜头前忘记镜头。专题《出租屋里的年味》由她独立完成拍摄与剪辑。</p>
+            <div class="nums"><span>作品 <b>38</b></span><span>粉丝 <b>7.4万</b></span></div>
+            <button class="author-more">查看档案</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 用户评价（引用摘录 + 短评列表） ===== -->
+  <section id="comments">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow">VOICE · 用户口碑</div>
+          <h2>合家欢闭门一家欢 <em>真实评价</em></h2>
+          <p class="desc">来自观众、创作者与合作企业的真实反馈，长度与角度各不相同，共同构成平台的口碑底稿。</p>
+        </div>
+      </div>
+      <div class="comment-mix">
+        <div class="quote-feature">
+          <div class="qm">“</div>
+          <p>我原本只是想学怎么给孩子拍视频，结果看完《一桌人间》第一集，给我妈打了个很长的电话。这个平台做的不是流量内容，是能让人放下手机去吃饭的内容。</p>
+          <div class="who"><span class="dot">王</span> 王喻 · 观众 · 两个孩子的母亲</div>
+        </div>
+        <div class="cmlist">
+          <div class="cm">
+            <div class="top"><span class="nm">李慕之</span><span class="time">12月1日</span><span class="stars">★★★★★</span></div>
+            <p>投稿流程比我预想的顺，审核也专业，会给出具体到镜头和字幕的修改建议，不是那种敷衍的模板回复。</p>
+          </div>
+          <div class="cm">
+            <div class="top"><span class="nm">赵一苇</span><span class="time">11月29日</span><span class="stars">★★★★★</span></div>
+            <p>企业家庭日那支成片在年会上放的时候，好几个同事都哭了。作为组织者，我觉得钱花得值，沟通也很省心。</p>
+          </div>
+          <div class="cm">
+            <div class="top"><span class="nm">孙小棠</span><span class="time">11月26日</span><span class="stars">★★★★☆</span></div>
+            <p>内容质量很稳，就是有些长片希望增加章节标记，方便直接跳到想看的部分。其他都挺好，界面也不吵。</p>
+          </div>
+          <div class="cm">
+            <div class="top"><span class="nm">何清野</span><span class="time">11月22日</span><span class="stars">★★★★★</span></div>
+            <p>作为独立创作者，这里的分成和曝光都透明，后台数据能看清楚每一支片子的表现，不用猜算法。</p>
+          </div>
+          <div class="cm">
+            <div class="top"><span class="nm">林翠萍</span><span class="time">11月18日</span><span class="stars">★★★★★</span></div>
+            <p>我六十岁了，第一次把自己做的菜拍成视频上传，居然有人认真评论。社区的氛围很好，没有乱七八糟的东西。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 图文索引 + 榜单 ===== -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow">INDEX · 图文索引</div>
+          <h2>合家欢闭门一家欢 <em>内容索引与榜单</em></h2>
+          <p class="desc">用索引与榜单快速定位内容，每项附摘要，少量配图，避免图片堆叠。</p>
+        </div>
+      </div>
+      <div class="index-grid">
+        <article class="card icard">
+          <div class="th">
+            <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 300'%3E%3Cdefs%3E%3ClinearGradient id='i1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23f5e6d0'/%3E%3Cstop offset='1' stop-color='%23d98b52'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='480' height='300' fill='url(%23i1)'/%3E%3Crect x='60' y='90' width='150' height='140' rx='8' fill='%23fff7ed' opacity='0.9'/%3E%3Crect x='80' y='112' width='110' height='10' rx='5' fill='%23c2410c' opacity='0.6'/%3E%3Crect x='80' y='136' width='80' height='10' rx='5' fill='%23c2410c' opacity='0.4'/%3E%3Crect x='80' y='160' width='96' height='10' rx='5' fill='%23c2410c' opacity='0.4'/%3E%3Ccircle cx='330' cy='150' r='60' fill='%23fff7ed' opacity='0.5'/%3E%3Cpath d='M300 150l22 22 44-46' stroke='%23c2410c' stroke-width='12' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" alt="家庭影像年度归档清单图示" width="480" height="300">
+          </div>
+          <div class="body">
+            <div class="k">实用清单</div>
+            <h3>家庭影像年度归档清单（可打印版）</h3>
+            <p>从素材命名到成品备份的完整步骤，附一段可直接复制的整理口诀，适合每年年末执行一次。</p>
+            <div class="foot">阅读 2.4 万 · 收藏 6,318</div>
+          </div>
+        </article>
+        <article class="card icard">
+          <div class="th">
+            <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 300'%3E%3Cdefs%3E%3ClinearGradient id='i2' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23273b4a'/%3E%3Cstop offset='1' stop-color='%236a8fa8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='480' height='300' fill='url(%23i2)'/%3E%3Ccircle cx='120' cy='90' r='42' fill='%23fde8c8' opacity='0.5'/%3E%3Crect x='70' y='170' width='340' height='14' rx='7' fill='%23fff' opacity='0.28'/%3E%3Crect x='70' y='196' width='250' height='12' rx='6' fill='%23fff' opacity='0.2'/%3E%3Crect x='70' y='220' width='290' height='12' rx='6' fill='%23fff' opacity='0.2'/%3E%3Cpath d='M330 140l60-40v80z' fill='%23fde8c8' opacity='0.7'/%3E%3C/svg%3E" alt="冷淑珍访谈录音与笔记索引图" width="480" height="300">
+          </div>
+          <div class="body">
+            <div class="k">人物访谈</div>
+            <h3>冷淑珍：我拍的从来不是家，是家里的人</h3>
+            <p>一次三小时的长谈节选，谈为什么坚持关上门拍、如何处理拍摄伦理，以及她对「记录」二字的最新理解。</p>
+            <div class="foot">阅读 3.1 万 · 收藏 4,205</div>
+          </div>
+        </article>
+        <article class="card icard">
+          <div class="th">
+            <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 300'%3E%3Cdefs%3E%3ClinearGradient id='i3' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23fbe9d8'/%3E%3Cstop offset='1' stop-color='%23c86a3a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='480' height='300' fill='url(%23i3)'/%3E%3Crect x='100' y='70' width='280' height='170' rx='12' fill='%23fff7ed' opacity='0.92'/%3E%3Ccircle cx='170' cy='130' r='24' fill='%23e07a45'/%3E%3Ccircle cx='240' cy='130' r='24' fill='%23c2410c'/%3E%3Ccircle cx='310' cy='130' r='24' fill='%23f59e0b'/%3E%3Crect x='130' y='176' width='220' height='10' rx='5' fill='%23c2410c' opacity='0.4'/%3E%3Crect x='130' y='198' width='160' height='10' rx='5' fill='%23c2410c' opacity='0.25'/%3E%3C/svg%3E" alt="三人合住出租屋年味布置索引图" width="480" height="300">
+          </div>
+          <div class="body">
+            <div class="k">在地文化</div>
+            <h3>出租屋里的年味：三个人的低成本布置攻略</h3>
+            <p>不回家也能过年，作者用不到三百元完成了一次仪式感布置，并给出可复用的清单与拍摄思路。</p>
+            <div class="foot">阅读 1.8 万 · 收藏 3,976</div>
+          </div>
+        </article>
+      </div>
+
+      <div class="board" style="margin-top:26px">
+        <div class="board-col">
+          <h3><span class="b">热</span>热度榜 · 本周</h3>
+          <ol>
+            <li><span class="r">1</span><span class="t">一桌人间 · 第1集</span><span class="v">12.8万</span></li>
+            <li><span class="r">2</span><span class="t">奶奶的三平米厨房</span><span class="v">8.6万</span></li>
+            <li><span class="r">3</span><span class="t">视频里的团圆饭</span><span class="v">7.2万</span></li>
+            <li><span class="r">4</span><span class="t">年度影像归档流程</span><span class="v">5.9万</span></li>
+          </ol>
+        </div>
+        <div class="board-col">
+          <h3><span class="b">新</span>新人榜 · 本月</h3>
+          <ol>
+            <li><span class="r">1</span><span class="t">夏知遥</span><span class="v">+1.4万</span></li>
+            <li><span class="r">2</span><span class="t">苏念慈</span><span class="v">+9,860</span></li>
+            <li><span class="r">3</span><span class="t">吴阿婆</span><span class="v">+7,420</span></li>
+            <li><span class="r">4</span><span class="t">何清野</span><span class="v">+6,105</span></li>
+          </ol>
+        </div>
+        <div class="board-col">
+          <h3><span class="b">碑</span>口碑榜 · 综合</h3>
+          <ol>
+            <li><span class="r">1</span><span class="t">一桌人间</span><span class="v">9.8分</span></li>
+            <li><span class="r">2</span><span class="t">老手艺人的一天</span><span class="v">9.6分</span></li>
+            <li><span class="r">3</span><span class="t">一年十秒</span><span class="v">9.5分</span></li>
+            <li><span class="r">4</span><span class="t">闭门一家欢</span><span class="v">9.4分</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 创作灵感 ===== -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="inspire">
+        <div class="sec-head" style="margin-bottom:20px">
+          <div>
+            <div class="eyebrow">IDEAS · 创作灵感</div>
+            <h2>合家欢闭门一家欢 <em>灵感工具箱</em></h2>
+          </div>
+        </div>
+        <div class="inspire-grid">
+          <div class="ins-item">
+            <h4>脚本灵感：一顿饭的三种开场</h4>
+            <p>从声音开场、从手部特写开场、从空椅子开场，三种适合家庭纪录片的低门槛开场方式。</p>
+            <code>#打开方式 03</code>
+          </div>
+          <div class="ins-item">
+            <h4>标题建议：把抽象换成具体</h4>
+            <p>「团圆」不如「最后一块鱼」，「陪伴」不如「他修了三天收音机」。具体名词更容易让人点开。</p>
+            <code>#标题工坊</code>
+          </div>
+          <div class="ins-item">
+            <h4>剪辑思路：留白比配乐更有力</h4>
+            <p>情绪段落尝试去掉配乐，保留环境声与呼吸声，观众会自己补上情绪，而不是被推着走。</p>
+            <code>#剪辑笔记</code>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 企业动态 + 合作 + FAQ ===== -->
+  <section id="news" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="two-col">
+        <div>
+          <div class="sec-head" style="margin-bottom:18px">
+            <div>
+              <div class="eyebrow">NEWS · 企业动态</div>
+              <h2 style="font-size:24px">官方发布与<em>企业动态</em></h2>
+            </div>
+          </div>
+          <ul class="news">
+            <li>
+              <time>12.01</time>
+              <div class="c"><b>「冬日团圆季」专题正式上线</b><p>冷淑珍新作《一桌人间》首发 2 集，同步开启家庭影像征集报名，优秀作品进入官方放映会。</p></div>
+            </li>
+            <li>
+              <time>11.24</time>
+              <div class="c"><b>创作者分成计划升级至 2.0</b><p>新增阶梯激励与年度口碑奖，结算周期缩短至月度，后台数据看板全面开放。</p></div>
+            </li>
+            <li>
+              <time>11.15</time>
+              <div class="c"><b>与六座城市文化馆达成内容合作</b><p>联合开展「老手艺人的一天」在地纪录计划，提供拍摄培训与设备支持。</p></div>
+            </li>
+            <li>
+              <time>11.06</time>
+              <div class="c"><b>平台通过内容安全年度审核</b><p>原创与正版授权体系完成升级，所有上传内容均经过双重品质审核。</p></div>
+            </li>
+          </ul>
+        </div>
+        <div id="faq">
+          <div class="sec-head" style="margin-bottom:18px">
+            <div>
+              <div class="eyebrow">FAQ · 帮助中心</div>
+              <h2 style="font-size:24px">常见问题<em>与解答</em></h2>
+            </div>
+          </div>
+          <div class="faq">
+            <details open>
+              <summary>如何向合家欢闭门一家欢投稿？</summary>
+              <div class="ans">注册创作者账号后，在「投稿入口」填写作品信息并上传成片。首次投稿建议时长 3–15 分钟，分辨率不低于 1080P。审核通常在 3 个工作日内完成，并给出具体修改建议。</div>
+            </details>
+            <details>
+              <summary>平台对家庭影像的拍摄伦理有要求吗？</summary>
+              <div class="ans">有。我们要求所有涉及家庭成员的内容获得出镜者知情同意，未成年人需监护人同意。涉及隐私场景须做必要处理，编辑部会在审核阶段逐条确认。</div>
+            </details>
+            <details>
+              <summary>创作者可以拿到怎样的收益？</summary>
+              <div class="ans">包含播放分成、专题约稿、企业定制项目与年度口碑奖四部分。分成计划 2.0 已支持月度结算，具体比例在创作者后台可查。</div>
+            </details>
+            <details>
+              <summary>企业可以定制家庭日影像服务吗？</summary>
+              <div class="ans">可以。我们提供品牌故事片、员工亲情关怀短片、年会回顾片等企业服务，从脚本策划到成片交付全流程跟进，支持多城市同步拍摄。</div>
+            </details>
+            <details>
+              <summary>内容是否为原创正版？</summary>
+              <div class="ans">平台所有上线内容均经过原创与授权核验，配乐与字体使用正版素材库。如发现侵权，可通过举报入口提交材料，我们会在核实后处理。</div>
+            </details>
+            <details>
+              <summary>手机拍摄的作品会被接受吗？</summary>
+              <div class="ans">会。我们更看重内容是否真实、是否有具体细节。手机拍摄建议使用横屏、稳定器或固定机位，并尽量保留环境声。</div>
+            </details>
+          </div>
+        </div>
+      </div>
+
+      <div class="two-col" style="margin-top:34px">
+        <div>
+          <div class="sec-head" style="margin-bottom:16px">
+            <div><h2 style="font-size:22px">合作<em>品牌与伙伴</em></h2></div>
+          </div>
+          <div class="partners">
+            <div class="partner"><span class="lg" style="background:#c2410c">城</span><span class="nm">城市文化馆联盟<small>在地纪录合作</small></span></div>
+            <div class="partner"><span class="lg" style="background:#0f766e">光</span><span class="nm">光年影像器材<small>设备与技术支持</small></span></div>
+            <div class="partner"><span class="lg" style="background:#7c3aed">拾</span><span class="nm">拾光出版社<small>影像集出版合作</small></span></div>
+            <div class="partner"><span class="lg" style="background:#b45309">暖</span><span class="nm">暖岸家居<small>家庭场景共建</small></span></div>
+          </div>
+        </div>
+        <div>
+          <div class="sec-head" style="margin-bottom:16px">
+            <div><h2 style="font-size:22px">联系<em>与投稿</em></h2></div>
+          </div>
+          <div class="card" style="padding:22px">
+            <p style="font-size:13.5px;color:var(--ink-soft);margin-bottom:12px">内容合作、企业定制、媒体采访与版权事宜，欢迎通过以下方式联系品牌团队。工作日内 24 小时内回复。</p>
+            <ul style="display:grid;gap:9px;font-size:13.5px;font-weight:700;color:var(--amber-deep)">
+              <li>合作邮箱：union@hejiahuan.studio</li>
+              <li>投稿通道：创作者后台 → 上传作品</li>
+              <li>服务时间：周一至周五 10:00–19:00</li>
+            </ul>
+            <div class="actions" style="margin-top:14px;border-top:1px dashed var(--line);padding-top:14px">
+              <button class="act" id="submitInline">我要投稿</button>
+              <button class="act" data-copy>⧉ 复制官网链接</button>
+              <button class="act" id="reportBtn">举报与反馈</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 关键词深度解析 ===== -->
+  <section class="analysis" id="analysis">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow">INSIGHT · 深度解析</div>
+          <h2>关于<em>合家欢闭门一家欢冷淑珍</em>的内容解析</h2>
+          <p class="desc">从品牌语义、内容方法、社区运营与行业价值四个层面，解释这个关键词组合背后的真实含义。</p>
+        </div>
+      </div>
+      <div class="analysis-grid">
+        <div class="a-block">
+          <h3><span class="n">1</span>「合家欢」：一种被反复书写的家庭情绪</h3>
+          <p>「合家欢」三个字看起来寻常，却很难拍好。它天然带有节日、团圆、喜庆的联想，如果只用大红大绿和背景音乐去堆，很容易变成空壳。合家欢闭门一家欢在处理这个词时，选择反其道而行：不拍聚会的高潮，而是拍准备的过程——谁在洗菜、谁在擦桌子、谁在门口等人。因为真正的家庭情绪往往藏在这些不起眼的动作里。</p>
+          <p>这也是品牌在内容标准上的一条硬线：<b>先有具体的人，才有合家欢</b>。平台要求创作者在投稿时写清楚人物关系与时间地点，避免用泛泛的煽情替代真实细节。正是这种克制，让合家欢三个字在平台上没有变成口号，而是变成了一种可被检验的拍摄方法。</p>
+        </div>
+        <div class="a-block">
+          <h3><span class="n">2</span>「闭门一家欢」：把镜头收回家门之内</h3>
+          <p>「闭门」是整个品牌最关键的限定词。它拒绝了宏大叙事，也拒绝了把家庭生活当奇观展示的倾向。门关起来之后，空间变小，人的表情反而更清楚。合家欢闭门一家欢的大量作品都发生在一百平米以内：厨房、客厅、阳台、楼道。摄影机不移动太多，靠人物自己走进画面。</p>
+          <p>这种方法的难点在于信任。品牌在每一集拍摄前都会进行至少两次不带机器的家访，确认家庭成员理解拍摄目的与使用范围。冷淑珍在多次访谈中提到，<b>如果一开门就举机器，你拍到的是表演，不是生活</b>。这条经验后来被写进平台的创作者手册，成为签约作者的第一课。</p>
+        </div>
+        <div class="a-block">
+          <h3><span class="n">3</span>「冷淑珍」：从个人风格到平台标准</h3>
+          <p>冷淑珍的身份很特殊：她既是品牌的发起人，也是内容标准的制定者。早期她以独立导演身份拍摄《闭门》系列，靠一部手持相机完成全部素材。那种粗粝但真诚的质感，后来成为平台审片时的重要参照。如今她更多退到监制位置，但依然坚持看每一集粗剪，并在批注里写清楚「这一段为什么留」。 </p>
+          <p>她给平台带来的不只是作品，还有一种工作方式：慢、反复确认、不轻易删掉沉默的段落。对于一家视频企业而言，这种坚持其实是一种稀缺资产。它让合家欢闭门一家欢在大量同质化的家庭内容中保持了辨识度，也让「冷淑珍」三个字成为品质与口碑的代名词。</p>
+        </div>
+        <div class="a-block">
+          <h3><span class="n">4</span>关键词之外：一个持续生长的内容生态</h3>
+          <p>把三个词放在一起看，会发现它其实描述了一条完整链路：<b>合家欢是题材，闭门一家欢是方法，冷淑珍是标准</b>。这条链路支撑起平台的内容生态——创作者按方法拍摄，编辑部按标准审核，观众按题材找到共鸣。三者形成闭环，社区才有持续运营的可能。</p>
+          <p>对企业和品牌方而言，这套体系同样有参考价值。家庭影像不是一次性的营销素材，而是可以长期沉淀的品牌资产。合家欢闭门一家欢为企业提供的定制服务，正是把这套方法论迁移到企业家庭日、员工关怀与品牌故事片中，用真实细节建立信任，用长期陪伴积累影响力。这也是我们坚持原创、正版、高清与专业审核的原因：只有基础扎实，口碑才会自然生长。</p>
+        </div>
+        <div class="a-block a-full">
+          <h3><span class="n">5</span>社区、创作者与未来：让「一家欢」被更多人看见</h3>
+          <p>平台目前覆盖三百余座城市，签约与入驻创作者超过三十七万。这个规模并不算大，但结构相对健康：有专业导演，也有刚学会用手机拍摄的普通父母；有长期专题，也有随手记录的十秒片段。合家欢闭门一家欢并不打算把所有人训练成同一种风格，而是希望提供一套可靠的工具与一个温和的社区，让不同的人都能找到自己的表达方式。</p>
+          <p>未来一年，平台会继续推进三件事：第一，完善创作者分成与版权保护，让认真拍片的人获得合理回报；第二，扩大线下放映与征集活动，把线上社区带到真实空间；第三，深化企业合作，让家庭影像成为企业社会责任与品牌故事的自然载体。我们相信，记录本身就有力量，而持续运营一个值得信赖的平台，是对这种力量最好的回应。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把你家的那顿饭，交给合家欢闭门一家欢</h2>
+          <p>无论你用的是相机还是手机，无论你想拍一集长片还是十秒日常，这里都有适合你的位置。加入创作者社区，参与「冬日团圆季」征集，让你的家庭故事进入官方放映会。</p>
+          <div class="cta-actions">
+            <button class="btn-primary" id="submitCta">立即上传作品</button>
+            <button class="btn-line" id="joinBtn">报名创作者计划</button>
+          </div>
+        </div>
+        <div class="cta-box">
+          <h3>投稿须知 · 快速了解</h3>
+          <ul>
+            <li>内容真实，人物关系清晰</li>
+            <li>分辨率不低于 1080P，横屏优先</li>
+            <li>涉及未成年人需监护人同意</li>
+            <li>审核 3 个工作日内反馈</li>
+            <li>优秀作品进入专题与放映会</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top">
+          <span class="mark">
+            <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <path d="M18 42c0-9 6-15 14-15s14 6 14 15" stroke="#fff7ed" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="24" cy="24" r="4" fill="#fdba74"/>
+              <circle cx="40" cy="24" r="4" fill="#fdba74"/>
+              <rect x="9" y="44" width="46" height="8" rx="4" fill="#fff7ed"/>
+            </svg>
+          </span>
+          <span class="name">合家欢闭门一家欢<small>HOME·UNION STUDIO</small></span>
+        </a>
+        <p>合家欢闭门一家欢官方网站 · 专注家庭影像的原创视频品牌企业。深耕亲情记录垂直领域，为创作者与企业搭建高品质内容生态，持续运营，值得信赖。</p>
+        <div class="foot-social">
+          <a href="#top" aria-label="微博">微</a>
+          <a href="#top" aria-label="微信">微</a>
+          <a href="#top" aria-label="视频号">视</a>
+          <a href="#top" aria-label="邮件">邮</a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#focus">焦点内容</a></li>
+          <li><a href="#videos">精品视频</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#analysis">深度解析</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>社区</h4>
+        <ul>
+          <li><a href="#authors">创作者矩阵</a></li>
+          <li><a href="#comments">用户口碑</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#news">合作品牌</a></li>
+          <li><a href="#news">联系与投稿</a></li>
+          <li><a href="#faq">版权与举报</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 合家欢闭门一家欢 版权所有 · 持续运营中</span>
+      <div class="links">
+        <a href="#faq">隐私政策</a>
+        <a href="#faq">用户协议</a>
+        <a href="#faq">版权声明</a>
+        <span>备案号：合家欢备 2026-0117 号</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast">已复制链接</div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" id="modalBox"></div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('on'); }, 2200);
+  }
+
+  /* 移动端导航 */
+  var burger = document.getElementById('burger');
+  var mainNav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ mainNav.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }
+  });
+
+  /* 搜索反馈 */
+  var searchInput = document.getElementById('searchInput');
+  var searchTip = document.getElementById('searchTip');
+  var suggest = ['冷淑珍','一桌人间','奶奶的厨房','团圆饭','年度归档','老手艺人','亲子成长','出租屋年味'];
+  function doSearch(){
+    var q = searchInput.value.trim();
+    if(!q){ searchTip.textContent = '请输入关键词，例如「冷淑珍」「一桌人间」「团圆饭」。'; searchTip.classList.add('on'); return; }
+    var hit = suggest.filter(function(s){ return s.indexOf(q) > -1 || q.indexOf(s) > -1; });
+    if(hit.length){
+      searchTip.textContent = '「' + q + '」匹配到 ' + hit.length + ' 组内容：' + hit.join('、') + '，已为你定位到精品内容区。';
+    }else{
+      searchTip.textContent = '暂未找到「' + q + '」的直接匹配，已为你显示焦点内容，可尝试「冷淑珍」「团圆」等关键词。';
+    }
+    searchTip.classList.add('on');
+    var target = document.getElementById('focus');
+    if(target){ target.scrollIntoView({behavior:'smooth'}); }
+  }
+  document.getElementById('searchBtn').addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ doSearch(); } });
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('[data-like]');
+    if(like){
+      var span = like.querySelector('span');
+      var n = span ? parseInt(span.textContent.replace(/,/g,''),10) : 0;
+      var liked = like.classList.toggle('liked');
+      if(span && !isNaN(n)){
+        span.textContent = (liked ? n + 1 : n - 1).toLocaleString('en-US');
+      }
+      toast(liked ? '已点赞，感谢支持原创内容' : '已取消点赞');
+      return;
+    }
+    var fav = e.target.closest('[data-fav]');
+    if(fav){
+      var on = fav.classList.toggle('faved');
+      if(on){ fav.innerHTML = '♥ 已收藏'; } else { fav.innerHTML = '☆ 收藏'; }
+      toast(on ? '已收藏到「我的家庭影像」' : '已取消收藏');
+      return;
+    }
+    var cp = e.target.closest('[data-copy]');
+    if(cp){
+      var link = 'hejiahuan-union.studio/family/one-table';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){ toast('链接已复制，可分享给家人'); }, function(){ toast('复制失败，请手动选择链接'); });
+      }else{
+        toast('链接已生成：' + link);
+      }
+      return;
+    }
+    var cm = e.target.closest('[data-comment]');
+    if(cm){
+      openModal('参与评论','欢迎留下你的观影感受，我们会认真阅读每一条真实评价。', 'comment');
+      return;
+    }
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var box = document.getElementById('modalBox');
+  function closeModal(){ mask.classList.remove('on'); box.innerHTML = ''; }
+  mask.addEventListener('click', function(e){ if(e.target === mask){ closeModal(); } });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ closeModal(); } });
+
+  function openModal(title, sub, type, extra){
+    var html = '<button class="close" type="button" aria-label="关闭">×</button>';
+    html += '<h3>' + title + '</h3>';
+    if(sub){ html += '<p class="m-sub">' + sub + '</p>'; }
+    if(type === 'comment'){
+      html += '<label for="mComment">你的评论</label><textarea id="mComment" placeholder="说说这条内容让你想起谁……"></textarea>';
+      html += '<div class="m-actions"><button class="btn-line" data-close>取消</button><button class="btn-primary" data-send="comment">发布评论</button></div>';
+    }else if(type === 'submit'){
+      html += '<label for="mName">作品名称</label><input id="mName" placeholder="例如：我妈的最后一块红烧鱼">';
+      html += '<label for="mAuthor">创作者昵称</label><input id="mAuthor" placeholder="你的昵称">';
+      html += '<label for="mLink">作品链接或说明</label><textarea id="mLink" placeholder="可填写网盘链接、拍摄时间与人物关系"></textarea>';
+      html += '<div class="m-actions"><button class="btn-line" data-close>取消</button><button class="btn-primary" data-send="submit">提交投稿</button></div>';
+    }else if(type === 'report'){
+      html += '<label for="mType">反馈类型</label><select id="mType"><option>内容问题</option><option>版权投诉</option><option>功能建议</option><option>其他</option></select>';
+      html += '<label for="mDesc">详细说明</label><textarea id="mDesc" placeholder="请描述具体情况，便于我们尽快核实"></textarea>';
+      html += '<div class="m-actions"><button class="btn-line" data-close>取消</button><button class="btn-primary" data-send="report">提交反馈</button></div>';
+    }else if(type === 'author' && extra){
+      html += '<p style="font-size:13.5px;color:var(--ink-soft);line-height:1.9">' + extra + '</p>';
+      html += '<div class="m-actions" style="margin-top:16px"><button class="btn-line" data-close>关闭</button><button class="btn-primary" data-send="follow">关注该创作者</button></div>';
+    }else if(type === 'join'){
+      html += '<label for="mMail">联系邮箱</label><input id="mMail" placeholder="用于接收创作者计划说明">';
+      html += '<label for="mField">擅长方向</label><input id="mField" placeholder="例如：家庭纪录 / 城市探索 / 剪辑教程">';
+      html += '<div class="m-actions"><button class="btn-line" data-close>取消</button><button class="btn-primary" data-send="join">提交申请</button></div>';
+    }
+    box.innerHTML = html;
+    mask.classList.add('on');
+    var first = box.querySelector('input,textarea,select');
+    if(first){ setTimeout(function(){ first.focus(); }, 60); }
+  }
+
+  box.addEventListener('click', function(e){
+    if(e.target.hasAttribute('data-close') || e.target.classList.contains('close')){
+      closeModal(); return;
+    }
+    var send = e.target.getAttribute('data-send');
+    if(send){
+      var map = {
+        comment: '评论已发布，感谢你的真实分享',
+        submit: '投稿已提交，审核结果将在 3 个工作日内反馈',
+        report: '反馈已收到，我们会在核实后处理',
+        follow: '已关注该创作者，新作品将第一时间提醒',
+        join: '申请已提交，创作者计划说明将发送至你的邮箱'
+      };
+      toast(map[send] || '操作成功');
+      closeModal();
+    }
+  });
+
+  /* 作者档案 */
+  var authorData = {
+    '冷淑珍': '纪录片导演，合家欢闭门一家欢品牌发起人。长期跟拍中国家庭的餐桌与厨房，主张「不打扰的记录」。代表作《一桌人间》《闭门》系列，累计播放超过两千万次。她坚持每集粗剪必看，并在批注中写明每一段取舍理由，是平台内容标准的主要制定者。',
+    '林晚照': '护士出身的家庭纪录创作者，因记录奶奶做饭开始拍摄。擅长自然光与长镜头，作品节奏缓慢但不沉闷。她认为家庭影像最重要的不是设备，而是愿意等待的耐心，曾获平台年度口碑作品奖，是社区里被模仿最多的创作者之一。',
+    '陈默存': '程序员出身的效率作者，把家庭影像整理成一套可执行的工作流：命名规则、云盘结构、年度归档模板一应俱全。他的教程被许多家庭直接照搬使用，风格清晰利落，常用流程图替代冗长讲解，是平台实用类内容的代表作者。',
+    '周小满': '在一线城市租房七年的城市观察者，记录同龄人如何在外地重建「家」。擅长把采访藏进日常对话，让受访者在镜头前忘记镜头。专题《出租屋里的年味》由她独立完成拍摄与剪辑，口碑与播放双高。'
+  };
+  document.addEventListener('click', function(e){
+    var card = e.target.closest('.card-open');
+    if(!card) return;
+    if(e.target.closest('[data-like],[data-fav],[data-copy],[data-comment]')) return;
+    var name = card.getAttribute('data-author');
+    if(name && authorData[name]){
+      openModal(name + ' · 创作者档案', '合家欢闭门一家欢 社区创作者', 'author', authorData[name]);
+    }
+  });
+
+  /* 投稿 / 举报 / 加入 */
+  function bind(id, fn){ var el = document.getElementById(id); if(el){ el.addEventListener('click', fn); } }
+  bind('submitTop', function(){ openModal('上传我的家庭作品','请填写基本信息，编辑部会在 3 个工作日内给出反馈。','submit'); });
+  bind('submitHero', function(){ openModal('上传我的家庭作品','请填写基本信息，编辑部会在 3 个工作日内给出反馈。','submit'); });
+  bind('submitCta', function(){ openModal('上传我的家庭作品','请填写基本信息，编辑部会在 3 个工作日内给出反馈。','submit'); });
+  bind('submitInline', function(){ openModal('联系与投稿','填写后我们会尽快与你联系。','submit'); });
+  bind('reportBtn', function(){ openModal('举报与反馈','感谢你帮助社区保持真实与健康。','report'); });
+  bind('joinBtn', function(){ openModal('报名创作者计划','留下联系方式，我们会发送完整说明。','join'); });
+  bind('authorMore', function(){ openModal('加入创作者计划','我们欢迎所有认真记录家庭的人，不设粉丝门槛。','join'); });
+  bind('announceMore', function(){
+    toast('已更新：冬日团圆季专题上线，冷淑珍新作首发，征集报名同步开启');
+    var t = document.getElementById('topics');
+    if(t){ t.scrollIntoView({behavior:'smooth'}); }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('on'); } else { toTop.classList.remove('on'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+})();
+</script>
+</body>
+  </html>
